@@ -9,3 +9,6 @@ Cargo.lock
 
 # Local cache for synchronized official Polkadot Product SDK skills
 .agent-cache/
+
+# Lean 4 build artifacts
+lean_verify/.lake/
