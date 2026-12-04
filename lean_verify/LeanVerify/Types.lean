@@ -1,12 +1,7 @@
 namespace LeanVerify
-
-structure Wallet where
-  balance : Nat
+inductive PqcVerifyResult where
+  | ok | expired | replayDetected | digestMismatch | invalidSignature
   deriving Repr, DecidableEq
 
-structure ProtocolState where
-  totalSupply : Nat
-  vaultBalance : Nat
-  deriving Repr, DecidableEq
-
+def rustFeeBps : Nat := 100
 end LeanVerify
